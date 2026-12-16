@@ -15,7 +15,7 @@ gem 'pagy', '~> 43.8'
 gem 'pg'
 
 # Use Puma as the app server
-gem 'puma', '~> 8.1'
+gem 'puma', '~> 8.2'
 
 # JSON serialization
 gem 'blueprinter'
@@ -37,7 +37,7 @@ gem 'faker', git: 'https://github.com/faker-ruby/faker.git', branch: 'main', req
 gem 'groupdate'
 
 # Image uploading and processing
-gem 'image_processing', '~> 2.2'
+gem 'image_processing', '~> 2.3'
 
 # Handle email catching
 gem 'letter_opener_web'
