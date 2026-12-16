@@ -15,7 +15,7 @@ gem 'pagy', '~> 43.8'
 gem 'pg'
 
 # Use Puma as the app server
-gem 'puma', '~> 8.1'
+gem 'puma', '~> 8.2'
 
 # JSON serialization
 gem 'blueprinter'
